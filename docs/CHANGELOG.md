@@ -1,3 +1,16 @@
+## [3.7.1](https://github.com/SkeLLLa/pinot-noir/compare/v3.7.0...v3.7.1) (2026-12-08)
+
+### 🛠 Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([c362e7e](https://github.com/SkeLLLa/pinot-noir/commit/c362e7edf8a740bd1ac01d06647626ed59236556))
+* **deps:** bump minimatch from 11.0.3 to 11.0.10 ([e801060](https://github.com/SkeLLLa/pinot-noir/commit/e8010600ef87c10931f99741606d817d66b97151))
+
+### 🧾 Other
+
+* **deps-dev:** bump @tsconfig/node-lts from 24.0.1 to 26.0.1 ([3f36988](https://github.com/SkeLLLa/pinot-noir/commit/3f36988f35c8fcf2810e4b7ad58764c970ddaac5))
+* **deps:** bump the all-actions group with 5 updates ([48593a0](https://github.com/SkeLLLa/pinot-noir/commit/48593a0dcced788b50ba7018ad3734dde5d1e486))
+* **deps:** bump the all-actions group with 5 updates ([430c042](https://github.com/SkeLLLa/pinot-noir/commit/430c04209ea4f0bbf0aeed7394abebf842ceb19c))
+
 ## [3.7.0](https://github.com/SkeLLLa/pinot-noir/compare/v3.6.1...v3.7.0) (2026-11-27)
 
 ### 📔 Docs
