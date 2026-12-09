@@ -268,8 +268,12 @@ class SequenceTransport implements IPinotBrokerTransport {
     return Promise.resolve();
   }
   get stats(): IPinotPoolStats {
-    return {} as IPinotPoolStats;
+    return mockPoolStats();
   }
+}
+
+function mockPoolStats(): IPinotPoolStats {
+  return new MockPool(brokerUrl, { agent: new MockAgent() }).stats;
 }
 
 void describe('Pinot client retries', async () => {
@@ -319,7 +323,7 @@ void describe('Pinot client retries', async () => {
 function stub(response: unknown): IPinotBrokerTransport {
   return {
     request: <TResponse>() => Promise.resolve(response as TResponse),
-    stats: { queued: 4 } as IPinotPoolStats,
+    stats: mockPoolStats(),
     close: () => Promise.resolve(),
     setMaxQueueSize: () => {},
   };
