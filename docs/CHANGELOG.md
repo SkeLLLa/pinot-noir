@@ -1,3 +1,9 @@
+## [3.7.2](https://github.com/SkeLLLa/pinot-noir/compare/v3.7.1...v3.7.2) (2026-12-09)
+
+### 🛠 Fixes
+
+* **deps:** bump the all-minor-patch group across 1 directory with 7 updates ([#140](https://github.com/SkeLLLa/pinot-noir/issues/140)) ([99c8b5e](https://github.com/SkeLLLa/pinot-noir/commit/99c8b5eb863a0e86ad9d34d970e9e3dd2bd952a7))
+
 ## [3.7.1](https://github.com/SkeLLLa/pinot-noir/compare/v3.7.0...v3.7.1) (2026-12-08)
 
 ### 🛠 Fixes
