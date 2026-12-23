@@ -1,3 +1,14 @@
+## [3.7.3](https://github.com/SkeLLLa/pinot-noir/compare/v3.7.2...v3.7.3) (2026-12-23)
+
+### 🧾 Other
+
+* **deps-dev:** bump semantic-release from 25.0.9 to 26.0.1 ([#135](https://github.com/SkeLLLa/pinot-noir/issues/135)) ([81749c2](https://github.com/SkeLLLa/pinot-noir/commit/81749c21b20cbe9b1c8ac685e9e4913b58ee1abc))
+* **deps:** bump the all-actions group across 1 directory with 6 updates ([baeb4c2](https://github.com/SkeLLLa/pinot-noir/commit/baeb4c2fad7bf17878c9a4267116ea69bd87d464))
+
+### 🛠 Fixes
+
+* **deps:** bump the all-minor-patch group across 1 directory with 8 updates ([d314ad1](https://github.com/SkeLLLa/pinot-noir/commit/d314ad1d6dabdea452843965e4a29f75c50fe534))
+
 ## [3.7.2](https://github.com/SkeLLLa/pinot-noir/compare/v3.7.1...v3.7.2) (2026-12-09)
 
 ### 🛠 Fixes
